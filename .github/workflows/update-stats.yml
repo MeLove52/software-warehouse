@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "data/software.csv"
+      - "scripts/generate_stats.py"
       - ".github/workflows/update-stats.yml"
   workflow_dispatch:
 
@@ -24,6 +25,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+
+      - name: Show repository files
+        run: |
+          pwd
+          find . -maxdepth 3 -type f | sort
 
       - name: Generate statistics
         run: python scripts/generate_stats.py
