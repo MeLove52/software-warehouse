@@ -1,6 +1,11 @@
 name,category,status,first_trial_date,last_trial_date,version,devices,function_score,stability_score,ux_score,sync_score,price_score,privacy_score,overall_score,pros,cons,uninstall_date,retest_allowed,retest_condition,abandon_reason,alternative,url,notes
-Winc,编辑器,永久启用,2027-01-01,2027-01-01,1.0.0,"Windows",5,4,5,4,4,5,4.6,"启动快;支持 Markdown","移动端同步偶尔延迟",,否,,,示例软件 B,https://example.com,免费版够用
-示例软件 C,截图,待复评,2027-01-01,2027-01-01,2.1.0,"Windows;iPad",3,2,3,3,2,3,2.7,"标注功能丰富","占用资源高;广告较多",2027-01-01,是,修复卡顿并取消强制广告,,示例软件 D,https://example.com,仅大版本更新后复测
-示例软件 E,下载工具,永久弃用,2027-01-01,2027-01-01,3.0.0,"Windows;Android",2,2,2,1,1,1,1.5,"支持多线程下载","隐私政策不清晰;捆绑安装",2027-01-01,否,,存在捆绑安装和隐私风险,示例软件 F,https://example.com,普通更新不复测
-Snipshot Mini,截图,永久弃用,2027-01-01,2027-01-01,,Windows,,,,,,,,,"功能与 Quicker 动作重叠，重复安装",2027-01-01,否,,截图与标注需求已由 Quicker 动作替代,"Quicker 动作（截图/OCR）",,"已卸载，不再复测；仅保留记录"
-Snipshot,截图,永久弃用,2027-01-01,2027-01-01,,Windows,,,,,,,,,"功能与 Quicker 动作重叠，重复安装",2027-01-01,否,,截图与标注需求已由 Quicker 动作替代,"Quicker 动作（截图/OCR）",,"已卸载，不再复测；仅保留记录"
+Winc,编辑器,永久启用,2027-01-01,2027-01-01,1.0.0,Windows,5,4,5,4,4,5,4.6,启动快;支持 Markdown,移动端同步偶尔延迟,,否,,,示例软件 B,https://example.com,免费版够用
+示例软件 C,截图,待复评,2027-01-01,2027-01-01,2.1.0,Windows;iPad,3,2,3,3,2,3,2.7,标注功能丰富,占用资源高;广告较多,2027-01-01,是,修复卡顿并取消强制广告,,示例软件 D,https://example.com,仅大版本更新后复测
+示例软件 E,下载工具,永久弃用,2027-01-01,2027-01-01,3.0.0,Windows;Android,2,2,2,1,1,1,1.5,支持多线程下载,隐私政策不清晰;捆绑安装,2027-01-01,否,,存在捆绑安装和隐私风险,示例软件 F,https://example.com,普通更新不复测
+snowshot,截图,永久弃用,2027-01-01,2027-01-01,,Windows,,,,,,,,,功能与 Quicker 动作重叠；重复安装,2027-01-01,否,,截图与标注需求已由 Quicker 动作替代,Quicker 动作（截图/OCR）,,原误记为 Snipshot；已卸载，不再复测
+snowshot mini,截图,永久弃用,2027-01-01,2027-01-01,,Windows,,,,,,,,,功能与 Quicker 动作重叠；重复安装,2027-01-01,否,,截图与标注需求已由 Quicker 动作替代,Quicker 动作（截图/OCR）,,原误记为 Snipshot Mini；已卸载，不再复测
+Snipaste,截图,永久弃用,2027-01-01,2027-01-01,,Windows,,,,,,,,,无 OCR,2027-01-01,否,,无 OCR，截图需求已由 Quicker 动作替代,Quicker 动作（截图/OCR）,https://zh.snipaste.com/,无 OCR；已由 Quicker 动作替代，不再复测
+Eaclip,截图,永久启用,2027-01-01,2027-01-01,,Windows,,,,,,,,截图与剪贴板一体,,,否,,,,,目前保留的截图软件；与 Quicker 联动方式待确认
+Directory Opus Pro,文件管理器,已卸载,2027-01-01,2027-01-01,,Windows,,,,,,,,功能很全面,费用较高;界面比较丑,2027-01-01,是,价格下调或界面改版后再评估,,Pulse,,已改用 Pulse
+ARKe,文件管理器,已卸载,2027-01-01,2027-01-01,,Windows,,,,,,,,,功能不够全面,2027-01-01,是,补齐核心功能后再评估,,Pulse,,已改用 Pulse
+Pulse,文件管理器,永久启用,2027-01-01,2027-01-01,,Windows,,,,,,,,另存为方便添加日期等信息;右侧有快捷按钮,内存占用相比 ARKe 较大,,否,,,,,目前使用的文件管理器
