@@ -1,0 +1,4 @@
+name,category,status,first_trial_date,last_trial_date,version,devices,function_score,stability_score,ux_score,sync_score,price_score,privacy_score,overall_score,pros,cons,uninstall_date,retest_allowed,retest_condition,abandon_reason,alternative,url,notes
+示例软件 A,笔记,在用,2027-01-01,2027-01-01,1.0.0,"Windows;iPhone",5,4,5,4,4,5,4.6,"启动快;支持 Markdown","移动端同步偶尔延迟",,否,,,示例软件 B,https://example.com,免费版够用
+示例软件 C,截图,待复评,2027-01-01,2027-01-01,2.1.0,"Windows;iPad",3,2,3,3,2,3,2.7,"标注功能丰富","占用资源高;广告较多",2027-01-01,是,修复卡顿并取消强制广告,,示例软件 D,https://example.com,仅大版本更新后复测
+示例软件 E,下载工具,永久弃用,2027-01-01,2027-01-01,3.0.0,"Windows;Android",2,2,2,1,1,1,1.5,"支持多线程下载","隐私政策不清晰;捆绑安装",2027-01-01,否,,存在捆绑安装和隐私风险,示例软件 F,https://example.com,普通更新不复测
